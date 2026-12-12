@@ -74,7 +74,6 @@ const projects = [
   type: "Mobile Application",
   status: "Android Studio Project",
   icon: Monitor,
-  liveUrl: "https://mma-crudop.onrender.com/",
   description:
     "An Android-based application developed to manage student records, courses, teachers, and attendance.",
   technologies: ["Kotlin", "Android Studio", "XML"],
@@ -97,6 +96,7 @@ const projects = [
     type: "Web Application",
     status: "CRUD Application",
     icon: Server,
+    liveUrl: "https://mma-crudop.onrender.com/",
     description:
       "A web-based application for managing student records through database-integrated CRUD operations.",
     technologies: ["Node.js", "Express.js", "MongoDB"],
