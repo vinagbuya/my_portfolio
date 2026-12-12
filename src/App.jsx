@@ -52,6 +52,7 @@ const projects = [
     type: "Web Application",
     status: "Thesis Project",
     icon: Database,
+    liveUrl: "https://anitech-0nk4.onrender.com/",
     description:
       "A Municipal Agriculture Office Information Management System with integrated mobile-based services for farmers in San Carlos City, Pangasinan.",
     technologies: ["Laravel", "PHP", "MySQL", "JavaScript", "PWA"],
@@ -73,6 +74,7 @@ const projects = [
   type: "Mobile Application",
   status: "Android Studio Project",
   icon: Monitor,
+  liveUrl: "https://mma-crudop.onrender.com/",
   description:
     "An Android-based application developed to manage student records, courses, teachers, and attendance.",
   technologies: ["Kotlin", "Android Studio", "XML"],
@@ -497,7 +499,17 @@ function App() {
             </div>
 
             <h3 id="project-modal-title" className="mt-5 text-3xl font-bold">
-              {selectedProject.title}
+              {selectedProject.liveUrl && (
+                  <a
+                    href={selectedProject.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg bg-violet-600 px-5 py-3 text-white hover:bg-violet-700 transition"
+                  >
+                    View Live Demo
+                    <ExternalLink size={18} />
+                  </a>
+                )}
             </h3>
 
             <p className="mt-5 leading-8 text-gray-400">
